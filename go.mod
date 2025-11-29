@@ -1,0 +1,15 @@
+module github.com/Anniext/rwmap
+
+go 1.23.0
+
+require (
+	github.com/json-iterator/go v1.1.12
+	golang.org/x/tools v0.28.0
+)
+
+require (
+	github.com/modern-go/concurrent v0.0.0-20180228061459-e0a39a4cb421 // indirect
+	github.com/modern-go/reflect2 v1.0.2 // indirect
+	golang.org/x/mod v0.22.0 // indirect
+	golang.org/x/sync v0.10.0 // indirect
+)
