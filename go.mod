@@ -1,4 +1,4 @@
-module github.com/Anniext/go-rwmap
+module github.com/Anniext/rwmap
 
 go 1.23.0
 
